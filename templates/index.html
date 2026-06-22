@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Password Security Lab</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container py-5">
+
+<div class="main-card">
+
+<h1>
+<i class="fas fa-shield-halved"></i>
+Password Security Lab
+</h1>
+
+<p class="subtitle">
+Cyber Security Learning Dashboard
+</p>
+
+<form method="POST">
+
+<div class="input-group mb-3">
+
+<input
+type="password"
+id="password"
+name="password"
+class="form-control"
+placeholder="Enter sample password"
+required
+>
+
+<button
+type="button"
+class="btn btn-dark"
+onclick="togglePassword()">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</div>
+
+<button class="btn scan-btn">
+
+<i class="fas fa-search"></i>
+Analyze Password
+
+</button>
+
+</form>
+
+{% if result %}
+
+<div class="result-card">
+
+<h3>
+<i class="fas fa-check-circle"></i>
+Scan Complete
+</h3>
+
+<p>
+<b>Strength:</b>
+{{result.strength}}
+</p>
+
+<p>
+<b>Entropy:</b>
+{{result.entropy}}
+</p>
+
+<label>SHA256 Hash</label>
+
+<textarea readonly>
+{{result.hash}}
+</textarea>
+
+</div>
+
+{% endif %}
+
+<div class="tips">
+
+<h4>
+<i class="fas fa-lock"></i>
+Security Tips
+</h4>
+
+<ul>
+<li>Use 12+ characters</li>
+<li>Mix uppercase and lowercase</li>
+<li>Add symbols and numbers</li>
+<li>Avoid common words</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function togglePassword(){
+
+let p=document.getElementById("password");
+
+if(p.type==="password"){
+p.type="text";
+}
+else{
+p.type="password";
+}
+
+}
+
+</script>
+
+</body>
+</html>

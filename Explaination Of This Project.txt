@@ -1,0 +1,139 @@
+
+**1. Entropy**
+Entropy ka matlab hota hai password kitna **unpredictable (guess karna mushkil)** hai.
+
+Example:
+
+* `abc123`
+* `X@9mL#72Kq!`
+
+Second password ka entropy zyada hai kyunki:
+
+* length zyada hai
+* uppercase hai
+* lowercase hai
+* symbols hai
+* numbers hai
+
+Aap interview me bol sakte ho:
+
+> "Entropy password ki randomness measure karti hai. Jitni entropy zyada hogi, password ko guess karna ya crack karna utna difficult hoga."
+
+---
+
+**2. SHA-256 Hashing**
+
+Hashing ek process hai jo password ko fixed encrypted-looking text me convert karta hai.
+
+Example:
+
+Password:
+
+```text
+Hello123
+```
+
+Hash:
+
+```text
+e3f6b2e8f3c8......
+```
+
+Important:
+
+* Original password directly database me save nahi hota
+* Sirf hash store hota hai
+* Hash ko reverse karke original password directly nahi milta
+
+Interview line:
+
+> "Hashing is used to securely store passwords instead of saving plain text passwords."
+
+---
+
+**3. Password Strength**
+
+Password strength check karta hai ki password kitna secure hai.
+
+Project me hum check kar rahe hain:
+
+* length ≥ 8
+* uppercase
+* lowercase
+* number
+* special character
+
+Example:
+
+Weak:
+
+```text
+hello123
+```
+
+Strong:
+
+```text
+H@llo123Secure
+```
+
+Interview line:
+
+> "The strength module evaluates password complexity using multiple security factors."
+
+---
+
+**4. Strength Levels**
+
+Aapke project me:
+
+* Very Weak
+* Weak
+* Medium
+* Strong
+* Very Strong
+
+Example:
+
+`12345`
+
+→ Very Weak
+
+`My@Secure2026`
+
+→ Very Strong
+
+---
+
+**5. Security Tips Section**
+
+Ye user ko batata hai secure password kaise banana hai.
+
+Example recommendations:
+
+* Use 12+ characters
+* Mix uppercase and lowercase
+* Add symbols and numbers
+* Avoid dictionary words
+
+---
+
+**6. Why Flask?**
+
+Agar poochhe "Flask kyu use kiya?"
+
+Answer:
+
+> "Flask is a lightweight Python web framework which helped me convert the cybersecurity concepts into an interactive web application."
+
+---
+
+**7. Full project explanation (30-second answer)**
+
+Aap directly ye bol sakte ho:
+
+> "I built a Password Security Lab using Python and Flask. The application demonstrates password security concepts such as SHA-256 hashing, password strength analysis, and entropy calculation. Users can enter a sample password and the system evaluates its security level and provides recommendations for stronger password practices."
+
+Ye explanation beginner project ke liye kaafi professional lagega.
+
+Aur ek small correction jo interview me help karega: *password crack* word avoid karna aur *password security analysis* bolna. Cybersecurity interviews me ye zyada positive aur professional lagta hai.
